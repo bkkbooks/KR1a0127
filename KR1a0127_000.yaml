@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1a0127/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書經部一
+  hash: sha256:5111095677a17a819f758c15b1f1277a321ca96156d9a58f561e94ee59984d92
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1a0127_WYG_000-1a, image: WYG0041/WYG0041-0479a.png}
+body:
+  text: 推易始末易類提要臣等謹案推易始末四卷國朝毛竒齡撰竒齡既述其兄之說作仲氏易復取漢唐宋以來言易之及于卦變者别加綜核以為是書其名推易蓋本繫辭傳剛柔相推一語仍仲氏易移易義也大㫖謂朱子本義雖載卦變圖於卷首而止以為孔子之易未著其為文周之易因上稽干寶荀爽虞翻諸家凡有卦變卦綜之說與宋以後相生反對諸圖具列于卷而以推易折衷之圖系于後朱子謂卦變乃易中之一義而竒齡則以為演畫繫辭之本㫖易義廣大觸類旁通見智見仁各明一理亦足與所撰仲氏易互相發明也乾隆四十五年二月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:0fd781660865972eebc360bb5c9ad4144093ccee7abc00e3be8eb26f6959c1d2
+metadata:
+  title: 推易始末
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 21:59:02.293669'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR1a0127/KR1a0127_000.txt
+hash: sha256:b1454514183c044ae0d2c8e235bc85be753448c5b92d6233708ae78cfc6b4844
